@@ -1,6 +1,6 @@
 # 尹南茜 · Nancy Yin
 
-> 前瑞幸咖啡店长（3 年）→ AI 产品方向 ｜ 4 个 AI 应用 0→1
+> 前瑞幸咖啡店长（3 年）→ AI 产品方向 ｜ 4 个应用原型 0→1（AI 能力探索 / Web / iOS）
 
 深圳 ｜ 邮箱 1207424428@qq.com ｜ 求职：AI 产品助理 / AI 应用产品 / AI 实施顾问
 
@@ -16,7 +16,7 @@
 
 ### 我拼个豆 · AI 图像识别与拼豆创作平台
 图片转拼豆方案：上传 → 图像处理 → 颜色/材料建议 → 作品管理。
-`Django · DRF · PostgreSQL · Celery · Redis · Docker · Pillow` ｜ 306 项测试通过
+`Django · DRF · PostgreSQL · Celery · Redis · Docker · Pillow` ｜ 309 项测试通过
 → [仓库](https://github.com/yinqiqi1005-crypto/wo-pin-ge-dou)
 
 ### RetailSense · 零售经营诊断与决策原型
@@ -25,7 +25,7 @@
 → [仓库](https://github.com/yinqiqi1005-crypto/retail-sense)
 
 ### Mirror（镜）· 情绪支持与安全边界对话原型
-本地 5-Agent 情绪反思 + 可选 DeepSeek / 本地 Qwen，高风险场景前置识别 + 用户控制权。
+本地多职责 Agent 协作 + 安全边界，可选 DeepSeek / 本地 Qwen；高风险场景前置识别 + 用户控制权。
 `Python · SQLite · HTTP · 模型 API`
 → [仓库](https://github.com/yinqiqi1005-crypto/mirror)
 
@@ -45,4 +45,4 @@ SwiftUI 本地优先，学习计划 + 题库（内容与代码分离）+ 间隔�
 
 ## 联系
 
-邮箱 1207424428@qq.com ｜ 电话 17370080614
+邮箱 1207424428@qq.com
