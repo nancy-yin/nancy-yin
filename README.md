@@ -22,7 +22,7 @@
 ### RetailSense · 零售经营诊断与决策原型
 把门店选品 / 定价 / 库存经验变成可交互的规则引擎（4 维加权评分 + 28% 利润红线）。
 `Python · Streamlit · pandas` ｜ 13 项核心测试通过
-→ [仓库](https://github.com/nancy-yin/retail-sense)
+→ [仓库](https://github.com/nancy-yin/retail-sense) ｜ [在线演示](https://retail-sense-pzbdkdejghpgimyggv89vg.streamlit.app/)
 
 ### Mirror（镜）· 情绪支持与安全边界对话原型
 本地多职责 Agent 协作 + 安全边界，可选 DeepSeek / 本地 Qwen；高风险场景前置识别 + 用户控制权。
