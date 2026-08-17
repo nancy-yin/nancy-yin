@@ -17,22 +17,22 @@
 ### 我拼个豆 · AI 图像识别与拼豆创作平台
 图片转拼豆方案：上传 → 图像处理 → 颜色/材料建议 → 作品管理。
 `Django · DRF · PostgreSQL · Celery · Redis · Docker · Pillow` ｜ 309 项测试通过
-→ [仓库](https://github.com/yinqiqi1005-crypto/wo-pin-ge-dou)
+→ [仓库](https://github.com/nancy-yin/wo-pin-ge-dou)
 
 ### RetailSense · 零售经营诊断与决策原型
 把门店选品 / 定价 / 库存经验变成可交互的规则引擎（4 维加权评分 + 28% 利润红线）。
 `Python · Streamlit · pandas` ｜ 13 项核心测试通过
-→ [仓库](https://github.com/yinqiqi1005-crypto/retail-sense)
+→ [仓库](https://github.com/nancy-yin/retail-sense)
 
 ### Mirror（镜）· 情绪支持与安全边界对话原型
 本地多职责 Agent 协作 + 安全边界，可选 DeepSeek / 本地 Qwen；高风险场景前置识别 + 用户控制权。
 `Python · SQLite · HTTP · 模型 API`
-→ [仓库](https://github.com/yinqiqi1005-crypto/mirror)
+→ [仓库](https://github.com/nancy-yin/mirror)
 
 ### 你你你学啦吗 · 医学考研学习管理 App
 SwiftUI 本地优先，学习计划 + 题库（内容与代码分离）+ 间隔重复。
 `SwiftUI · 本地优先`
-→ [仓库](https://github.com/yinqiqi1005-crypto/exam-workbench)
+→ [仓库](https://github.com/nancy-yin/exam-workbench)
 
 ## 工作经历
 
